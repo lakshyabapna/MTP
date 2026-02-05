@@ -11,7 +11,7 @@ const Sidebar = () => {
             <div className="sidebar-header">
                 <div className="sidebar-logo">
                     <ShieldCheck size={28} className="text-teal-500" />
-                    <span>UrbanIQ</span>
+                    <span className="text-xl font-bold tracking-tight text-white">UrbanIQ</span>
                 </div>
             </div>
 
